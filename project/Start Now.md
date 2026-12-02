@@ -5,7 +5,13 @@
 
 	But those regrets certainly aligns with my dreams, when I was kid, I dreamt of lots of things, being a super cool hacker that no one can ever catch, or being a youtuber, which sure I tried, just a bit, then got bored and just stopped doing it.
 
-	 I tend to have a chronic habit 
+	 I tend to have a chronic habit of being leaving this halfway done, I would go and do this thing for some amount of time, Id be very motived and interested in it, but as time passes I would eventually lose interest. Maybe its because of my environment, because when I was doing these things, no one around was doing it. 
+
+	Big examples would be stuff like, youtube, working out doing calisthenics, learning a new language, in my case chinese, or maybe grinding out computer science or doing boxes in hackthebox
+
+	Besides those things, I did have many other side entertainment hobbies like playing apex legends, cs, rocket league, chess, and even cubing.
+
+	But because the way that I am, I never ended up taking anything serious. So I e
 - My earlier situation, how I was doing mentally.
 
 

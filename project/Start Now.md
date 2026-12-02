@@ -11,13 +11,16 @@
 
 	Besides those things, I did have many other side entertainment hobbies like playing apex legends, cs, rocket league, chess, and even cubing.
 
-	But because the way that I am, I never ended up taking anything serious. So I e
-- My earlier situation, how I was doing mentally.
-
+	But because the way that I am, I never ended up taking anything serious. So I eventually became good, but not good enough.
+	
 
 
 - My ideal dreams and ambitions, how I idealized university life, and my plans for going forward.
+		Changing the environment live in, doesnt necessarily cause a change to your own self. Going from highschool to studying university, thats local language is completely different than my own. You would think that, oh because the people around you is speaking a different language, then you would obviously have to adapt right?
 
+	Thats easy to say, and its not always true. You can study abroad for 1 to 2 years, but still have people around you speaking a language that is familiar to your own. Keeping yourself away from the actual local language, inhibits learning and, in the end, you never really get to be able to speak the local language. Which is exactly what happened to me. 
+
+	
 
 
 
@@ -30,3 +33,11 @@
 
 
 
+Radar doesnt need the outer blue circle border thing, and we currently lack an intro, i think showing the first screen instantly is too abrupt, maybe a fade in, set the scene up, then start talking
+
+One day you sink past five thousand meters, in this you should probably use the ui and type something down like make it swooooosh from the surface deep down, or sinks.
+
+I think we should avoid using the "real gameplay footage" and just copy the gameplay footage and show it in the video
+
+0:15 the radar keeps spinning when it reaches 0 which creates an awkward tension
+and the total sink overlaps with the red krill, 
